@@ -1,6 +1,6 @@
 # Juan Manuel Venturelli
 
-**Digital Marketing & Creative Technology Specialist** · Barcelona, Spain
+**Digital Marketing & Performance Specialist** · Barcelona, Spain
 
 I combine marketing strategy and web development: I plan how a brand reaches people, then build the site or tool that makes it happen.
 
