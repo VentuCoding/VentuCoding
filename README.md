@@ -6,6 +6,8 @@ I combine marketing strategy and web development: I plan how a brand reaches peo
 
 I'm looking to join a company's marketing team.
 
+**Portfolio and case studies:** [juan-manuel-venturelli.vercel.app](https://juan-manuel-venturelli.vercel.app)
+
 ## What I work on
 
 - **Marketing:** Google Ads, Meta Ads, SEO & SEM, Google Analytics 4, Microsoft Clarity, social media and digital strategy
